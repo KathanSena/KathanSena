@@ -1,16 +1,17 @@
-## Hi there 👋
+<p align="center"><img src="assets/banner.svg" alt="Kathan. I build software and AI tools." width="100%"></p>
 
-<!--
-**KathanSena/KathanSena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Queen's University Belfast. I like building tools that are useful and honest about their limits.
 
-Here are some ideas to get you started:
+<img src="assets/projects.svg" alt="Projects">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does | Built with |
+|---|---|---|
+| [**Exact MCP**](https://github.com/KathanSena/exact-mcp) | Gives AI agents exact unit, money, date and finance answers, cross-checked by two engines | TypeScript |
+| [**Quack**](https://github.com/KathanSena/quack-icehacks-2026) | Debugging coach that asks questions instead of handing over the fix (IceHacks 2026) | Python, JavaScript, Gemini |
+| [**Rhythm**](https://github.com/KathanSena/Rhythm) · [live](https://rhythm-eta-six.vercel.app) | Helps small retailers spot overdue repeat shoppers | TypeScript |
+| [**Detour Lab**](https://github.com/KathanSena/detour-lab) · [live](https://detour-lab-murex.vercel.app/) | Simulator showing who a street redesign helps and who it leaves out | JavaScript |
+| [**PhytoTerroir**](https://github.com/KathanSena/phytoterroir) | Maps medicinal plant records without exposing exact locations | Python, JavaScript |
+
+<img src="assets/toolkit.svg" alt="Toolkit">
+
+**Languages:** TypeScript · JavaScript · Python · Java
